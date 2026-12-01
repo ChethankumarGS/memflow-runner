@@ -1,0 +1,122 @@
+{
+ "w256_b32_FF_0.72v_-40c": {
+  "area_um2": 1061.7,
+  "delay_ps": 305.91,
+  "power_uw": 13.67
+ },
+ "w256_b32_FF_0.72v_125c": {
+  "area_um2": 1061.7,
+  "delay_ps": 348.5,
+  "power_uw": 22.08
+ },
+ "w256_b32_FF_0.8v_-40c": {
+  "area_um2": 1061.7,
+  "delay_ps": 247.78,
+  "power_uw": 16.88
+ },
+ "w256_b32_FF_0.8v_125c": {
+  "area_um2": 1061.7,
+  "delay_ps": 282.28,
+  "power_uw": 27.26
+ },
+ "w256_b32_SS_0.72v_-40c": {
+  "area_um2": 1061.7,
+  "delay_ps": 466.32,
+  "power_uw": 13.67
+ },
+ "w256_b32_SS_0.72v_125c": {
+  "area_um2": 1061.7,
+  "delay_ps": 531.25,
+  "power_uw": 22.08
+ },
+ "w256_b32_SS_0.8v_-40c": {
+  "area_um2": 1061.7,
+  "delay_ps": 377.72,
+  "power_uw": 16.88
+ },
+ "w256_b32_SS_0.8v_125c": {
+  "area_um2": 1061.7,
+  "delay_ps": 430.31,
+  "power_uw": 27.26
+ },
+ "w256_b32_TT_0.72v_-40c": {
+  "area_um2": 1061.7,
+  "delay_ps": 373.06,
+  "power_uw": 13.67
+ },
+ "w256_b32_TT_0.72v_125c": {
+  "area_um2": 1061.7,
+  "delay_ps": 425.0,
+  "power_uw": 22.08
+ },
+ "w256_b32_TT_0.8v_-40c": {
+  "area_um2": 1061.7,
+  "delay_ps": 302.17,
+  "power_uw": 16.88
+ },
+ "w256_b32_TT_0.8v_125c": {
+  "area_um2": 1061.7,
+  "delay_ps": 344.25,
+  "power_uw": 27.26
+ },
+ "w64_b32_FF_0.72v_-40c": {
+  "area_um2": 265.4,
+  "delay_ps": 269.92,
+  "power_uw": 3.42
+ },
+ "w64_b32_FF_0.72v_125c": {
+  "area_um2": 265.4,
+  "delay_ps": 307.5,
+  "power_uw": 5.52
+ },
+ "w64_b32_FF_0.8v_-40c": {
+  "area_um2": 265.4,
+  "delay_ps": 218.63,
+  "power_uw": 4.22
+ },
+ "w64_b32_FF_0.8v_125c": {
+  "area_um2": 265.4,
+  "delay_ps": 249.07,
+  "power_uw": 6.82
+ },
+ "w64_b32_SS_0.72v_-40c": {
+  "area_um2": 265.4,
+  "delay_ps": 411.46,
+  "power_uw": 3.42
+ },
+ "w64_b32_SS_0.72v_125c": {
+  "area_um2": 265.4,
+  "delay_ps": 468.75,
+  "power_uw": 5.52
+ },
+ "w64_b32_SS_0.8v_-40c": {
+  "area_um2": 265.4,
+  "delay_ps": 333.28,
+  "power_uw": 4.22
+ },
+ "w64_b32_SS_0.8v_125c": {
+  "area_um2": 265.4,
+  "delay_ps": 379.69,
+  "power_uw": 6.82
+ },
+ "w64_b32_TT_0.72v_-40c": {
+  "area_um2": 265.4,
+  "delay_ps": 329.17,
+  "power_uw": 3.42
+ },
+ "w64_b32_TT_0.72v_125c": {
+  "area_um2": 265.4,
+  "delay_ps": 375.0,
+  "power_uw": 5.52
+ },
+ "w64_b32_TT_0.8v_-40c": {
+  "area_um2": 265.4,
+  "delay_ps": 266.62,
+  "power_uw": 4.22
+ },
+ "w64_b32_TT_0.8v_125c": {
+  "area_um2": 265.4,
+  "delay_ps": 303.75,
+  "power_uw": 6.82
+ }
+}
